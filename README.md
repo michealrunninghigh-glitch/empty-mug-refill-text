@@ -38,6 +38,9 @@ python3 -P -s main.py
 ```
 
 Writes `/output/entry.txt` (117 characters, UTF-8, one line).
+Verified with `python3 -P -s main.py`: stdout and the file both
+hold exactly the one line above, 117 bytes, inside the 1–159
+character gate.
 
 ---
 
